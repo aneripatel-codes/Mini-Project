@@ -1,0 +1,139 @@
+         .parent{
+            background-color:rgb(254, 145, 207);
+            width:900px;
+            height:1500px;
+            place-items:center;
+            border-width:10px;
+            border-radius:30px;
+            border-style:solid;
+           /* border-color: rgb(243, 86, 211);*/
+        }
+
+        body{
+            display:flex;
+            justify-content:center;
+            background-color: rgb(240, 200, 244);
+          
+        }
+        
+        .heading{
+            color:#eda3cc;
+            background-color:rgb(134, 53, 118);
+            width:800px;
+         color: white;
+         font-size: 23px;;
+            text-align:center;
+            height:150px;
+            margin-top:10px;
+            border-radius:10px;
+            border-style:inset;
+            border-width:20px;
+            border-color:rgb(163, 113, 156);
+            text-shadow:1px 1px 2px rgb(122, 112, 121);
+        }
+       
+      .sub{ 
+            margin:20px;  
+            display: flex;
+           justify-content: space-around;
+            align-items: center;
+                    
+        }
+
+        .card{
+            font-size:9px;
+            font-size: 20px;
+            text-shadow:1px 1ox 2px rgb(243, 139, 212);
+            border-radius:20px;
+            background-color:rgb(193, 74, 114);
+            color:rgb(214, 178, 178);
+            padding:20px;    
+            margin:20px ; 
+        }
+         .options{
+            border-radius:50px;
+            background-color:rgb(212, 98, 138);
+            height:50px;
+            width:50px;
+            justify-content:center;
+            display:flex;
+            align-items:center;
+            box-shadow: 3px 3px 5px grey; 
+            cursor: pointer;   
+            margin-top:900px;
+            margin-left: -20px;
+
+        }
+        .options p{
+            font-size:20px;
+            color:white;
+           cursor:pointer;}
+    
+        
+
+        p{ 
+            
+            color:rgb(221, 29, 93);
+            font-size:30px;
+            text-shadow: 1px 1px 1px grey;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+           .data{
+            
+            color:rgba(255, 255, 255, 0.694);
+            width:700px;
+            border-radius:20px;
+            padding:20px;
+            margin:20px;
+            font-size:18px;
+            height:30px;
+            
+           }
+    
+          .Extra{
+            background-color:rgb(219, 111, 246);
+            padding:10px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            text-shadow: 1px 1px 2px grey; 
+            margin-right:500;
+            width:700px;
+            height:60px;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            border-radius:10px;
+            border:solid;
+            font-size: 35px;
+           }
+              .exp{
+                background-color:rgb(143, 46, 141);
+                color:white;
+                justify-content:left;
+                display:flex;
+                align-items:left;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                padding:10px;
+                height:40px;
+                border-radius:10px;
+                margin:20px;
+                font-size:25px;
+                text-shadow: 1px 1px 2px grey;;
+                box-shadow: 1px 1px 2px grey;
+              }
+               
+
+       .pay{
+                background-color:rgb(143, 46, 141);
+                color:white;
+                justify-content:left;
+                display:flex;
+                align-items:left;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                padding:10px;
+                height:50px;
+                border-radius:10px;
+                margin:20px;
+                font-size:25px;
+                text-shadow: 1px 1px 2px rgb(87, 86, 86);
+                box-shadow: 1px 1px 2px rgb(11, 4, 4);
+              }

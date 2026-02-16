@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style1.css">
+ <title>MiniProject:Expense Tracker</title>
+</head>
+<body>
+    <div class="parent">
+ <div class="heading">
+    <h1>My Expense Tracker</h1>
+   <p> <h3>Track your monthly spending</h3></p>
+</div>
+<div class="sub">
+<div class="card"><b>Total spent </b> 
+    $90,00 </div>
+<div class="card"><b>Highest Category</b>
+<br>BILLS</div>
+<div class="card"><b>Current Month</b>
+    <br>FEB,2026</div>
+</div>
+<br>
+<div class="data">
+<div class="Extra">EXPENCE CATEGORIES</div>
+<hr>
+<div class="exp">FOOD :   ₹10,000</div>
+<div class="exp">TRANSPORT :  ₹2000</div>
+<div class="exp">SHOPPING : ₹20,000 </div>
+<div class="exp">ENTERTAINMENT ₹7,000</div>
+<div class="exp">OTHERS ₹6,000</div>
+
+
+
+
+    <div class="Extra"> RECENT TRANSACTIONS</div>
+<div class="pay">Groceries<br> 25 Jan 2026 ₹5,000
+</div>
+<div class="pay"> Bus Pass<br> 20 Jan 2026 ₹1,000
+</div>
+<div class="pay">Book My Show<br> 14 jan 2026 ₹10,000
+
+
+</div>
+</div>
+<div class="options">
+      <p>+</p>
+      </div>      
+      <p>More</p>    
+</div>
+
+</body>
+</html>
